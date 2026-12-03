@@ -291,14 +291,13 @@ private fun CountryItem(
     leadingContent = {
       leadingContent(country)
     },
-    headlineContent = {
-      headlineContent(country)
-    },
     modifier = Modifier.clickable {
       onClick(country)
     },
     colors = colors,
-  )
+  ) {
+    headlineContent(country)
+  }
 }
 
 @Composable

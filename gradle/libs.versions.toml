@@ -2,6 +2,7 @@
 agp = "9.5.3"
 
 android-sdk-compile = "37"
+android-sdk-compileMinor = "1"
 android-sdk-target = "37"
 android-sdk-min = "24"
 
@@ -34,7 +35,7 @@ buildscript-dokka = { module = "org.jetbrains.dokka:dokka-gradle-plugin", versio
 buildscript-kotlin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 buildscript-publish = { module = "com.vanniktech:gradle-maven-publish-plugin", version.ref = "publish" }
 
-compose-material3 = "org.jetbrains.compose.material3:material3:1.9.0"
+compose-material3 = "org.jetbrains.compose.material3:material3:1.13.0"
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "composeJetbrains" }
 
 detektCompose = { module = "io.nlopez.compose.rules:detekt", version.ref = "detektCompose" }
